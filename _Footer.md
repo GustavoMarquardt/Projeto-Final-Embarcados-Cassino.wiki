@@ -1,0 +1,1 @@
+![](file:///C:/Users/gusta/Downloads/diagrama%20lab.grafos.png)
